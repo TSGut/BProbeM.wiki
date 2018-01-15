@@ -2,7 +2,9 @@
 
 `ProbeShowDirectionalPlot` allows no options or arguments. If you wish to create more customized plots instead of this automatic one, you can obtain the data generated from [`ProbeDirectionalScan`](ProbeDirectionalScan) via the [`ProbeGetDirectionalData`](ProbeGetDirectionalData) command.
 
-### Example
+### Examples
+
+## Fuzzy 2-sphere
 
 ```Mathematica
 << BProbe`
@@ -17,5 +19,26 @@ ProbeDirectionalScan[0.2,ShowAutoPlot->False];
 ProbeShowDirectionalPlot[];
 (* This will print automatic directional scan ListPlot which we chose to skip above. *)
 (* Since the Pauli Matrices exhibit exceptional rotational symmetry the scans of all 3 axes will overlap. *)
+```
+
+## [Gaussian Unitary Matrix Distribution]
+
+```Mathematica
+<< BProbe`
+
+(* Generate 5x20x20 random GUE matrices *)
+RandoMatrices = ConstantArray[0, 5];
+For[i = 1, i <= 5, i++,
+    RandoMatrices[[i]] = RandomVariate[GaussianUnitaryMatrixDistribution[20]];
+];
+
+ProbeInit[RandoMatrices];
+
+ProbeDirectionalScan[0.1,ShowAutoPlot->False];
+(* Since we disabled ShowAutoPlot, this will execute without any output. *)
+
+ProbeShowDirectionalPlot[];
+(* This will print automatic directional scan ListPlot which we chose to skip above. *)
+(* Since the matrices are Gaussian they will not exhibit strong rotational symmetry. The 5 scans will thus not overlap. *)
 
 ```
