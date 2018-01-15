@@ -37,14 +37,13 @@ The methods constituting this package can be divided into four categories:
 
 [`ProbeScan`](ProbeScan) is the primary scanning utility. It implements the algorithm to rasterize the semi-classical limit of the brane configuration defined by a set of matrices as submanifold of the target space ![](http://mathurl.com/jswxa39.png). After scanning, the coordinates of the collected points can be retrieved with the method [`ProbeGetPoints`](ProbeGetPoints). Optionally, information about their tangent spaces is obtainable via [`ProbeGetTangentspaces`](ProbeGetTangentspaces).
 
-The methods [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy), [`ProbeGetEnergies`](ProbeGetEnergies), [`ProbeGetGroundstate`](ProbeGetGroundstate), [`ProbeGetGroundstates`](ProbeGetGroundstates) and [`ProbeGetExpectedLocation`](ProbeGetExpectedLocation) are helper functions which have nothing to do with the actual scanning procedure. However, they can be used to get specific information of certain points in the target space ![](http://mathurl.com/jswxa39.png).
+The commands [`ProbeGetOperator`](ProbeGetOperator),[`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy), [`ProbeGetEnergies`](ProbeGetEnergies), [`ProbeGetGroundstate`](ProbeGetGroundstate), [`ProbeGetGroundstates`](ProbeGetGroundstates) and [`ProbeGetExpectedLocation`](ProbeGetExpectedLocation) are helper functions which have nothing to do with the actual scanning procedure. However, they can be used to get specific information of certain points in the target space ![](http://mathurl.com/jswxa39.png).
 
 Before the methods with the `Probe` prefix can be used, the package *has to be initialized* by calling the method [`ProbeInit`](ProbeInit).
 
 In addition, this package provides matrix representations of SU(2) and SU(3) through the methods [`MatrixRepSU2`](MatrixRepSU2) and [`MatrixRepSU3`](MatrixRepSU3) for convenience, since they exhibit a class of more or less well known fuzzy branes.
 
-For a detailed description of the methods and examples please visit the associated Wiki-pages. They are accompanied with small examples. For larger examples, see the [Examples](#examples)-section.
-
+For a detailed description of the methods and examples please visit the associated Wiki-pages. They are accompanied with small examples. Two larger examples that go through a typical application process including the thought process of BProbeM are provided in the [Examples](#examples)-section.
 
 ## Examples
 
@@ -53,6 +52,5 @@ For a detailed description of the methods and examples please visit the associat
 See the attached [Wolfram Mathematica notebook on the Fuzzy 2-sphere](fuzzy_sphere.nb).
 
 ### [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
-
 
 See the attached [Wolfram Mathematica notebook on GUE matrices](fuzzy_sphere.nb).
