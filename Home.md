@@ -46,7 +46,7 @@ In addition, this package provides matrix representations of SU(2) and SU(3) thr
 For a detailed description of the methods and examples please visit the associated Wiki-pages. They are accompanied with small examples. For larger examples, see the [Examples](#examples)-section.
 
 
-## Examples
+## Instructive Examples
 
 ### Fuzzy 2-sphere
 
