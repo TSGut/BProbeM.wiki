@@ -5,7 +5,7 @@ If for example [`ProbeScan`](ProbeScan) was not called before, the returned list
 This method admits no arguments nor options.
 
 
-## Example
+## Examples
 
 ### Fuzzy 2-sphere
 
