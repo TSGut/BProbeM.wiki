@@ -1,6 +1,6 @@
 ### Arguments
 
-`ProbeDirectionalScan` has the following (non-optional) arguments:
+`ProbeDirectionalScan` has one non-optional argument:
 
 Argument | Description
 :-------:|:-------------
