@@ -4,7 +4,7 @@
 
 BProbeM is a [fork](https://en.wikipedia.org/wiki/Fork_(software_development)) of [BProbe](https://github.com/lschneiderbauer/BProbe), adding several features for scanning such as the newly added directional scans, improves and completes missing documentation and improves typical scenario computation times by changing how some internal procedures are handled.
 
-The underlying theory is not described in this document, and for a comprehensive treatment is referred to [the paper introducing the original BProbe](https://arxiv.org/abs/1601.08007).
+The underlying theory is not described in this documentation, and for a comprehensive treatment is referred to [the paper introducing the original BProbe](https://arxiv.org/abs/1601.08007).
 
 ## Installation & Getting Started
 
