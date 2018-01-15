@@ -20,8 +20,8 @@ Argument | Description
 Options | Description
 :------:|:------------
 `StepNumber`| Set how many steps of length determined by input stepsize are taken in each direction. If a non-natural number is entered, the program takes its absolute value and then its ceiling function to arrive at a natural number.<br>**Detault:** `StepNumber->100`<br>**Example:** `StepNumber->500`
-`ReplacePoints` | If set to True the scanning algorithm replaces each new point by its corresponding location expectation value in each step. *Use with caution:* This makes an interpretation of the scan significantly harder, since the results will no longer lie directly along the standard unit axes. <br>**Default:** `False`<br>**Example:** `ReplacePoints->True`
 `ShowAutoPlot` | If set to True this will automatically print a ListPlot of the directional scan data. Regardless of this setting, this autoplot can be printed again using the the [`ProbeShowDirectionalPlot[]`](ProbeShowDirectionalPlot) command. More customized plots should be created using the [`ProbeGetDirectionalData[]`](ProbeGetDirectionalData) command.<br>**Detault:**`True`<br>**Example:**`ProbeDirectionalScan[0.5,StepNumber->100,ShowAutoPlot->False]`
+`ReplacePoints` | If set to True the scanning algorithm replaces each new point by its corresponding location expectation value in each step. *Use with caution:* This makes an interpretation of the scan *significantly* harder, since the results will no longer lie directly along the standard unit axes. This option is only recommended if you feel like you know what you are doing. Also, this comes at a significant computational cost and will thus take longer to complete than if set to False. <br>**Default:** `False`<br>**Example:** `ReplacePoints->True`
 
 ## Examples
 
