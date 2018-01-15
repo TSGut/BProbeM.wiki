@@ -1,11 +1,11 @@
-`MatrixRepSU2` returns a specific matrix representation of the group SU(2) with dimension as given as argument. The method returns a [`List`] of three matrices.
+`MatrixRepSU2` returns a specific matrix representation of the group SU(2) with dimension as given as non-optional argument. The method returns a [`List`] of three matrices.
 
 
 This method admits no options.
 
 ### Arguments
 
-`MatrixRepSU2` has the following (non-optional) arguments:
+`MatrixRepSU2` has one non-optional argument:
 
 Argument | Description
 :-------:|:-----------
