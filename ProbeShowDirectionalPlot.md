@@ -16,5 +16,6 @@ ProbeDirectionalScan[0.2,ShowAutoPlot->False];
 
 ProbeShowDirectionalPlot[];
 (* This will print automatic directional scan ListPlot which we chose to skip above. *)
+(* Since the Pauli Matrices exhibit exceptional rotational symmetry the scans of all 3 axes will overlap. *)
 
 ```
