@@ -21,3 +21,70 @@ Options | Description
 :------:|:------------
 `StepNumber`| Set how many steps of length determined by input stepsize are taken in each direction. If a non-natural number is entered, the program takes its absolute value and then its ceiling function to arrive at a natural number.<br>**Detault:** `StepNumber->100`<br>**Example:** `StepNumber->500`
 `ShowAutoPlot` | If set to True this will automatically print a ListPlot of the directional scan data. Regardless of this setting, this autoplot can be printed again using the the [`ProbeShowDirectionalPlot[]`](ProbeShowDirectionalPlot) command. More customized plots should be created using the [`ProbeGetDirectionalData[]`](ProbeGetDirectionalData) command.<br>**Detault:**`True`<br>**Example:**`ProbeDirectionalScan[0.5,StepNumber->100,ShowAutoPlot->False]`
+
+## Examples
+
+### Fuzzy 2-sphere
+
+```Mathematica
+<< BProbe`
+
+(* initialization *)
+t = PauliMatrix[{1,2,3}];
+ProbeInit[t];
+
+ProbeDirectionalScan[0.2];
+(* Since we did not disable ShowAutoPlot, this finish by printing the automatic plot. *)
+(* Since the Pauli Matrices exhibit exceptional rotational symmetry *)
+(* the scans of all 3 axes will overlap. *)
+```
+
+### [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
+
+```Mathematica
+<< BProbe`
+
+(* Generate 5x20x20 random GUE matrices *)
+RandoMatrices = ConstantArray[0, {5}];
+For[i = 1, i <= 5, i++,
+    RandoMatrices[[i]] = RandomVariate[GaussianUnitaryMatrixDistribution[20]];
+];
+
+ProbeInit[RandoMatrices,StartingPoint->ConstantArray[0, {5}]];
+
+ProbeDirectionalScan[0.1,StepNumber->150,ShowAutoPlot->False];
+(* Since we disabled ShowAutoPlot, this will execute without any output. *)
+
+ProbeShowDirectionalPlot[];
+(* This will print automatic directional scan ListPlot which we chose to skip above. *)
+(* Since the matrices are Gaussian they will not exhibit strong rotational symmetry. *) 
+(* The 5 scans will thus not overlap. *)
+
+```
+
+### **Scaled** [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
+
+```Mathematica
+<< BProbe`
+
+(* Generate 5x20x20 random GUE matrices, but stretch the first of them a factor 10 *)
+RandoMatrices = ConstantArray[0, 5];
+For[i = 1, i <= 5, i++,
+    RandoMatrices[[i]] = RandomVariate[GaussianUnitaryMatrixDistribution[20]];
+];
+RandoMatrices[[1]]=10*RandoMatrices[[1]]; 
+
+ProbeInit[RandoMatrices,StartingPoint->{0,0,0,0,0}];
+
+ProbeDirectionalScan[0.1,StepNumber->150,ShowAutoPlot->False];
+(* Since we disabled ShowAutoPlot, this will execute without any output. *)
+
+ProbeShowDirectionalPlot[];
+(* This will print automatic directional scan ListPlot which we chose to skip above. *)
+(* Since the matrices are Gaussian they will not exhibit strong rotational symmetry. *) 
+(* The 5 scans will thus not overlap. *)
+
+(* Take note of how the scan in the direction corresponding to the stretched matrix changes *)
+(* compared to the unstretched case above. *)
+
+```
