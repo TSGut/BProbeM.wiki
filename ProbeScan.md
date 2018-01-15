@@ -17,7 +17,7 @@ During the calculation, its progress is indicated by the Mathematica-[`Monitor`]
 * the number of points which are in the queue for processing.
 
 and optionally it can also show you:
-* the number of points rejected due to certain restrictions set in [Options].
+* the number of points rejected due to certain restrictions set via [options].
 * the largest 'small' eigenvalue emerging during the calculation,
 * the largest energy-gradient emerging during the calculation,
 * the largest energy value emerging during the calculation.
