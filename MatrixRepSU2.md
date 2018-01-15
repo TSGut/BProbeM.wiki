@@ -17,13 +17,13 @@ Argument | Description
 ```Mathematica
 << BProbe`
 
-(* the following returns a list of Pauli matrices *)
 MatrixRepSU2[2]
+(* Returns list of Pauli matrices *)
 
-(* create a list of 4x4 matrices *)
 t = MatrixRepSU2[4];
+(* Creates a list of 4x4 matrices *)
 
-(* you can for example directly in conjunction with ProbeInit *)
+(* This can then be used for initialization with ProbeInit *)
 ProbeInit[t];
 ```
 
