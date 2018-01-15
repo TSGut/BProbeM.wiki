@@ -35,12 +35,8 @@ ProbeInit[t];
 
 ProbeDirectionalScan[0.2];
 (* Since we did not disable ShowAutoPlot, this prints the automatic plot. *)
-(* Since the Pauli Matrices exhibit exceptional rotational symmetry *)
-(* the scans of all 3 axes will overlap. *)
-
-(* Note the form of the scan: at the radius of the 2-sphere we see clear *)
-(* minima in each direction. We can also see already that the sphere is hollow! *)
 ```
+Since the fuzzy 2-sphere exhibits exceptional rotational symmetry the scans of all 3 axes will overlap. Note the form of the scan: at the radius of the 2-sphere we see clear minima in each direction. We can also see already that the sphere is hollow!
 
 ### [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
 
