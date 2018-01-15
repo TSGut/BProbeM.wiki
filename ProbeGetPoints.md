@@ -12,7 +12,7 @@ This method admits no arguments nor options.
 ```Mathematica
 << BProbe`
 
-(* initialization *)
+(* Initialization *)
 t = PauliMatrix[{1,2,3}];
 ProbeInit[t];
 
@@ -32,23 +32,18 @@ The following neat example plots the generated points "on the fly", so that you 
 ```Mathematica
 << BProbe`
 
-(* initialization *)
+(* Initialization *)
 t = PauliMatrix[{1,2,3}];
 ProbeInit[t];
 
 (* Create a 3D Plot consisting of the calculated points *)
 Dynamic[ListPointPlot3D[ProbeGetPoints[], BoxRatios -> Automatic]]
 
-(* at this point you will just see one point in the plot *)
+(* At this point you will just see one point in the plot, the starting point. *)
 
-(* now activate the scanning procedure and watch the plot *)
+(* Now activate the scanning procedure and watch the plot. *)
 ProbeScan[];
 
 (* If your computer is not too fast, *)
-(* you should see the sphere building up over time *)
-
-(* when the calculation has finished, you can, of course, *)
-(* also just retrieve the plain point list and store *)
-(* it in the variable 'pl' in this case *)
-pl = ProbeGetPoints[];
+(* you should see the sphere building up over time. *)
 ```
