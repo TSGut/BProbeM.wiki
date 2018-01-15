@@ -1,0 +1,1 @@
+This method admits no arguments nor options.
