@@ -1,3 +1,7 @@
+`ProbeDirectionalScan` is an implementation of a semi-naive scanning procedure that tends to give a good first impression of the locations of local energy minima. It 
+
+`ProbeDirectionalScan` outputs a plot of its data automatically unless `ShowAutoPlot` is set to `False`. In any case, the plot of the data can always be regained again later using [`ProbeShowDirectionalPlot[]`](ProbeShowDirectionalPlot) and customized plots can be created by obtaining the scan data directly using [`ProbeGetDirectionalData[]`](ProbeGetDirectionalData).
+
 ### Arguments
 
 `ProbeDirectionalScan` has one non-optional argument:
