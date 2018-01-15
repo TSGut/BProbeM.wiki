@@ -18,7 +18,8 @@ ProbeDirectionalScan[0.2,ShowAutoPlot->False];
 
 ProbeShowDirectionalPlot[];
 (* This will print automatic directional scan ListPlot which we chose to skip above. *)
-(* Since the Pauli Matrices exhibit exceptional rotational symmetry the scans of all 3 axes will overlap. *)
+(* Since the Pauli Matrices exhibit exceptional rotational symmetry *)
+(* the scans of all 3 axes will overlap. *)
 ```
 
 ### [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
@@ -39,6 +40,7 @@ ProbeDirectionalScan[0.1,ShowAutoPlot->False];
 
 ProbeShowDirectionalPlot[];
 (* This will print automatic directional scan ListPlot which we chose to skip above. *)
-(* Since the matrices are Gaussian they will not exhibit strong rotational symmetry. The 5 scans will thus not overlap. *)
+(* Since the matrices are Gaussian they will not exhibit strong rotational symmetry. *) 
+(* The 5 scans will thus not overlap. *)
 
 ```
