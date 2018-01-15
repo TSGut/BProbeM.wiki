@@ -1,3 +1,3 @@
-ProbeShowDirectionalPlot is a simple command that reproduces the automatically created directional scan plot generated from [ProbeDirectionalScan](ProbeDirectionalScan). Naturally, it thus requires [ProbeDirectionalScan](ProbeDirectionalScan) to be run before being able to be used.
+`ProbeShowDirectionalPlot` is a simple command that reproduces the automatically created directional scan plot generated from `[ProbeDirectionalScan](ProbeDirectionalScan)`. Naturally, it thus requires `[ProbeDirectionalScan](ProbeDirectionalScan)` to be run before being able to be used.
 
-ProbeShowDirectionalPlot allows no options or arguments. If you wish to create more customized plots instead of this automatic one, you can obtain the data generated from [ProbeDirectionalScan](ProbeDirectionalScan) via the [ProbeGetDirectionalData](ProbeGetDirectionalData) command.
+`ProbeShowDirectionalPlot` allows no options or arguments. If you wish to create more customized plots instead of this automatic one, you can obtain the data generated from [ProbeDirectionalScan](ProbeDirectionalScan) via the [ProbeGetDirectionalData](ProbeGetDirectionalData) command.
