@@ -1,4 +1,4 @@
-`ProbeGetDirectionalData` grabs the data produced by the directional scans via `ProbeDirectionalScan`. Naturally, this means `ProbeDirectionalScan` has to be run before executing `ProbeGetDirectionalData`.
+`ProbeGetDirectionalData` grabs the data produced by the directional scans via [`ProbeDirectionalScan`](ProbeDirectionalScan). Naturally, this means [`ProbeDirectionalScan`](ProbeDirectionalScan) has to be run before executing `ProbeGetDirectionalData`.
 
 This command is primarily intended to be used to generate customized plots for directional scans instead of resorting to the automatic plots.
 
