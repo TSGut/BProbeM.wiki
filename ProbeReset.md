@@ -1,5 +1,5 @@
 `ProbeReset` resets the package such that the [`ProbeScan`](ProbeScan) starts a completely new calculation. Additionally it is possible to set a new starting point via [StartingPoint](#options). If the option [StartingPoint](#options) is not specified, the starting point is kept the same.
-If you want it to change the starting point back to a global minimum of the displacement energy, you can do this by specifying `StartingPoint->"GlobalMinimum"'. Note: If you skipped the calculation of a global minimum by picking a specific starting point, choosing `StartingPoint->"GlobalMinimum" will trigger the calculation of the global minimum, so only pick that option if you wish to spend the time to look for a global minimum.
+If you want it to change the starting point back to a global minimum of the displacement energy, you can do this by specifying `StartingPoint->"GlobalMinimum"`. Note: If you skipped the calculation of a global minimum by picking a specific starting point, choosing `StartingPoint->"GlobalMinimum" will trigger the calculation of the global minimum, so only pick that option if you wish to spend the time to look for a global minimum.
 
 After the initialization of the package with [`ProbeInit`](ProbeInit), a call of `ProbeReset` is not necessary.
 
