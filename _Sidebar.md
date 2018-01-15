@@ -14,6 +14,11 @@
 <br>[`ProbeGetPoints`](ProbeGetPoints) ([ex](ProbeGetPoints#example))
 <br>[`ProbeGetTangetspaces`](ProbeGetTangentspaces) ([ex](ProbeGetTangentspaces#example))
 
+[`ProbeDirectionalScan`](ProbeDirectionalScan) ([opts](ProbeDirectionalScan#options), [ex](ProbeDirectionalScan#example))
+<br>[`ProbeReset`](ProbeReset) ([opts](ProbeReset#options), [ex](ProbeReset#example))
+<br>[`ProbeGetDirectionalData`](ProbeGetDirectionalData) ([ex](ProbeGetDirectionalData#example))
+<br>[`ProbeShowDirectionalPlot`](ProbeShowDirectionalPlot) ([ex](ProbeShowDirectionalPlot#example))
+
 [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy) ([args](ProbeGetGroundstateEnergy#arguments), [ex](ProbeGetGroundstateEnergy#example))
 <br>[`ProbeGetEnergies`](ProbeGetEnergies) ([args](ProbeGetEnergies#arguments), [ex](ProbeGetEnergies#example))
 <br>[`ProbeGetGroundstate`](ProbeGetGroundstate) ([args](ProbeGetGroundstate#arguments), [ex](ProbeGetGroundstate#example))
