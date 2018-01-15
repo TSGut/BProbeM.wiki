@@ -2,9 +2,9 @@
 
 `ProbeShowDirectionalPlot` allows no options or arguments. If you wish to create more customized plots instead of this automatic one, you can obtain the data generated from [`ProbeDirectionalScan`](ProbeDirectionalScan) via the [`ProbeGetDirectionalData`](ProbeGetDirectionalData) command.
 
-### Examples
+## Examples
 
-## Fuzzy 2-sphere
+### Fuzzy 2-sphere
 
 ```Mathematica
 << BProbe`
@@ -21,7 +21,7 @@ ProbeShowDirectionalPlot[];
 (* Since the Pauli Matrices exhibit exceptional rotational symmetry the scans of all 3 axes will overlap. *)
 ```
 
-## [Gaussian Unitary Matrix Distribution]
+### [Gaussian Unitary Matrix Distribution]
 
 ```Mathematica
 << BProbe`
