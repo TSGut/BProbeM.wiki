@@ -20,15 +20,10 @@ ProbeInit[t];
 ProbeScan[];
 
 (* You can store all the calculated points as follows. *)
-
+pointlist = ProbeGetPoints[];
 
 (* Create a 3D Plot consisting of the calculated points *)
-ListPointPlot3D[ProbeGetPoints[], BoxRatios -> Automatic]
-
-(* when the calculation has finished, you can, of course, *)
-(* also just retrieve the plain point list and store *)
-(* it in the variable 'pl' in this case *)
-
+ListPointPlot3D[pointlist , BoxRatios -> Automatic]
 ```
 
 ### Live-updating Fuzzy 2-sphere
