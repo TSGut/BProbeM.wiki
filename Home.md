@@ -17,9 +17,9 @@ The methods constituting this package can be divided into four categories:
 * Initialization
 	* [`ProbeInit`](ProbeInit) ([arguments](ProbeInit#arguments), [options](ProbeInit#options), [example](ProbeInit#example))
 * Directional scanning in preparation for the actual scan
-        * [`ProbeDirectionalScan`](ProbeDirectionalScan) ([options](ProbeDirectionalScan#options), [example](ProbeDirectionalScan#example))
-        * [`ProbeGetDirectionalData`](ProbeGetDirectionalData)([example](ProbeGetDirectionalData#example))
-        * [`ProbeShowDirectionalPlot`](ProbeShowDirectionalPlot)([example](ProbeGetDirectionalData#example))
+	* [`ProbeDirectionalScan`](ProbeDirectionalScan) ([options](ProbeDirectionalScan#options), [example](ProbeDirectionalScan#example))
+	* [`ProbeGetDirectionalData`](ProbeGetDirectionalData)([example](ProbeGetDirectionalData#example))
+	* [`ProbeShowDirectionalPlot`](ProbeShowDirectionalPlot)([example](ProbeGetDirectionalData#example))
 * Scanning using quasi-coherent state algorithm
 	* [`ProbeScan`](ProbeScan) ([options](ProbeScan#options), [example](ProbeScan#example))
 	* [`ProbeReset`](ProbeReset) ([options](ProbeReset#options), [example](ProbeReset#example))
