@@ -42,7 +42,9 @@ Options | Description
 `UpdateInterval` | Sets the update interval of the status information panel in seconds. This value shouldn't be chosen too small since it could negatively influence performance. The default value should serve you well in this regard.<br>**Default:** `0.1`<br>**Example:** `UpdateInterval->0.5`
 
 
-### Example
+## Examples
+
+### Fuzzy 2-sphere
 ```Mathematica
 << BProbe`
 
@@ -57,6 +59,10 @@ limit of the fuzzy brane defined by the 3 Pauli matrices.
 See [ProbeGetPoints](ProbeGetPoints) for information on how to retrieve this point cloud.
 
 The result will be an approximation to the unit sphere embedded in R^3.
+
+### [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
+
+### **Scaled** [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
 
 
 [`ProbeReset`]: ProbeReset
