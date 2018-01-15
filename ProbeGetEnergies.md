@@ -1,4 +1,4 @@
-`ProbeGetEnergies` is similar to [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy). The difference is, it does not only return the smallest energy, but all energies of the (Laplace-/Dirac-) probe in question.
+`ProbeGetEnergies` is similar to [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy). The difference is, it does not only return the smallest energy, but all energies of the Laplace or Dirac operator in question.
 
 This method admits no options.
 
