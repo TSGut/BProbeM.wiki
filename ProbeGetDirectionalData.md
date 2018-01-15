@@ -11,7 +11,7 @@ This method admits no arguments nor options.
 ```Mathematica
 << BProbe`
 
-(* initialization *)
+(* Initialization *)
 t = PauliMatrix[{1,2,3}];
 ProbeInit[t];
 
