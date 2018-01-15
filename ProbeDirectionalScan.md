@@ -60,10 +60,11 @@ ProbeDirectionalScan[0.1,StepNumber->150,ShowAutoPlot->False];
 
 ProbeShowDirectionalPlot[];
 (* This will print the automatic ListPlot which we chose to skip above. *)
-(* Since the matrices are Gaussian they will not exhibit strong rotational symmetry. *) 
-(* The 5 scans will thus not overlap. *)
-
 ```
+
+Since the matrices are Gaussian they will not exhibit strong rotational symmetry. The 5 scans will thus not overlap. We will not see any relevant minima here aside from the one around the origin, because the matrices are Gaussian and simply stated contain no semi-classical geometry.
+
+
 
 ### **Scaled** [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
 
@@ -84,10 +85,7 @@ ProbeDirectionalScan[0.1,StepNumber->150,ShowAutoPlot->False];
 
 ProbeShowDirectionalPlot[];
 (* This will print automatic directional scan ListPlot which we chose to skip above. *)
-(* Since the matrices are Gaussian they will not exhibit strong rotational symmetry. *) 
-(* The 5 scans will thus not overlap. *)
-
-(* Take note of how the scan in the direction corresponding to the stretched *)
-(* matrix changes compared to the unstretched case above. *)
-
 ```
+
+Since the matrices are Gaussian they will not exhibit strong rotational symmetry, the 5 scans will thus not overlap. Take note of how the scan in the direction corresponding to the stretched matrix changes compared to the unstretched case above! We will not see any relevant minima here aside from the one around the origin, because the matrices are Gaussian and simply stated contain no semi-classical geometry. However, we can clearly observe that the point cloud around the origin is stretched in the direction that was scaled.
+
