@@ -21,7 +21,7 @@ ProbeShowDirectionalPlot[];
 (* Since the Pauli Matrices exhibit exceptional rotational symmetry the scans of all 3 axes will overlap. *)
 ```
 
-### [Gaussian Unitary Matrix Distribution]
+### [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
 
 ```Mathematica
 << BProbe`
