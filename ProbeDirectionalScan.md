@@ -59,7 +59,7 @@ ProbeDirectionalScan[0.1,StepNumber->150,ShowAutoPlot->False];
 (* Since we disabled ShowAutoPlot, this will execute without any output. *)
 
 ProbeShowDirectionalPlot[];
-(* This will print automatic directional scan ListPlot which we chose to skip above. *)
+(* This will print the automatic ListPlot which we chose to skip above. *)
 (* Since the matrices are Gaussian they will not exhibit strong rotational symmetry. *) 
 (* The 5 scans will thus not overlap. *)
 
