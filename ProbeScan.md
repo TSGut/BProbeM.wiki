@@ -14,10 +14,10 @@ Of course, this immediately raises the question, how to start a completely new c
 
 During the calculation, its progress is indicated by the Mathematica-[`Monitor`] function. It always shows you:
 * the number of already gathered points,
-* the number of points which are in the queue for processing,
-* the number of rejected points (due to [options](#options)).
+* the number of points which are in the queue for processing.
 
 and optionally it can also show you:
+* the number of points rejected due to certain restrictions set in [Options].
 * the largest 'small' eigenvalue emerging during the calculation,
 * the largest energy-gradient emerging during the calculation,
 * the largest energy value emerging during the calculation.
