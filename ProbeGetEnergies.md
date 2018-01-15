@@ -1,0 +1,25 @@
+`ProbeGetEnergies` is similar to [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy). The difference is, it does not only return the smallest energy, but all energies of the (Laplace-/Dirac-) probe in question.
+
+This method admits no options.
+
+### Arguments
+
+`ProbeGetEnergies` has the following (non-optional) arguments:
+
+Argument | Description
+:-------:|:-----------
+`point` | A point in the target space ![](http://mathurl.com/jswxa39.png), which must be represented as a [`List`](https://reference.wolfram.com/language/ref/List.html) of d numbers.
+
+
+### Example
+
+```Mathematica
+<< BProbe`
+
+t = PauliMatrix[{1,2,3}];
+ProbeInit[t];
+
+(* prints out the eigenvalues of the (Laplace-/Dirac-) operator *)
+(* in question at the point {1,0,0} *)
+Print[ ProbeGetEnergies[{1,0,0}] ];
+```
