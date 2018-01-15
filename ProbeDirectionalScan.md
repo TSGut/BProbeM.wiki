@@ -1,3 +1,12 @@
+### Arguments
+
+`ProbeDirectionalScan` has the following (non-optional) arguments:
+
+Argument | Description
+:-------:|:-------------
+`size_of_each_step`     | Sets how large each step will be. Lower size means higher precision scans but higher computational cost. Start at a relatively high stepsize and gradually decrease it until you see structure to not waste computational time. The stepsize has to be a positive real number - if a non-positive or non-real number is entered, the program will take its absolute value as the actual stepsize.
+
+
 ### Options
 
 `ProbeDirectionalScan` admits the following options:
