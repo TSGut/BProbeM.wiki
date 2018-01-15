@@ -11,7 +11,7 @@ After the initialization of the package with [`ProbeInit`](ProbeInit), a call of
 
 Options | Description
 :------:|:------------
-`StartingPoint` | If you want to change the starting point of the calculation, you can change it with this option. The allowed input is either a particular starting point or `"GlobalMinimum"`. In this case you can specify a point in ![](http://mathurl.com/plpn9q4.png) via a [`List`](https://reference.wolfram.com/language/ref/List.html) of m values. The dimension of the starting point has to match the length of the list of matrices. <br>**Example:** `StartingPoint->{0.1,0.2,5.}`
+`StartingPoint` | If you want to change the starting point of the calculation, you can change it with this option. The allowed input is either a particular starting point ![](http://mathurl.com/plpn9q4.png) via a [`List`](https://reference.wolfram.com/language/ref/List.html) of m values. or `"GlobalMinimum"`. The dimension of the starting point has to match the length of the list of matrices. <br>**Example:** `StartingPoint->{0.1,0.2,5.}`
 
 
 ### Example
