@@ -67,7 +67,7 @@ ProbeShowDirectionalPlot[];
 ```Mathematica
 << BProbe`
 
-(* Generate 5x20x20 random GUE matrices, but stretch the first of them a factor 10 *)
+(* Generate 5x20x20 random GUE matrices, but stretch the first of them by factor 10 *)
 RandoMatrices = ConstantArray[0, 5];
 For[i = 1, i <= 5, i++,
     RandoMatrices[[i]] = RandomVariate[GaussianUnitaryMatrixDistribution[20]];
