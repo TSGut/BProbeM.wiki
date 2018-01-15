@@ -1,4 +1,4 @@
-`ProbeScan` performs the actual scanning procedure. It implements the algorithm to rasterize the semi-classical limit of the brane configuration defined by a set of matrices as submanifold of the target space ![](http://mathurl.com/jswxa39.png). For more information, see [the paper containing the theoretical background.](https://arxiv.org/abs/1601.08007).
+`ProbeScan` performs the actual scanning procedure. It implements the algorithm to rasterize the semi-classical limit of the brane configuration defined by a set of matrices as submanifold of the target space ![](http://mathurl.com/jswxa39.png). For more information, see [the paper containing the theoretical background.](https://arxiv.org/abs/1601.08007)
 
 ### How to use `ProbeScan`
 
