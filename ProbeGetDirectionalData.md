@@ -24,7 +24,7 @@ plist=ProbeGetDirectionalData[];
 ListPlot[plist,PlotLabel->"This can be fully customized like any Mathematica ListPlot"]
 (* Print a customized ListPlot *)
 
-ListLinePlot[plist,PlotLabel->"This can be fully customized like any Mathematica ListPlot"]
+ListLinePlot[plist,PlotLabel->"This can be fully customized as well"]
 (* For sufficiently dense stepsize and stepnumber a ListLinePlot can make sense *)
 
 ```
