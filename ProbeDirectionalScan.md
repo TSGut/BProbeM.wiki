@@ -34,7 +34,7 @@ t = PauliMatrix[{1,2,3}];
 ProbeInit[t];
 
 ProbeDirectionalScan[0.2];
-(* Since we did not disable ShowAutoPlot, this finish by printing the automatic plot. *)
+(* Since we did not disable ShowAutoPlot, this will finish by printing the automatic plot. *)
 (* Since the Pauli Matrices exhibit exceptional rotational symmetry *)
 (* the scans of all 3 axes will overlap. *)
 ```
