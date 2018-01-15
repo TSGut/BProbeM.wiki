@@ -34,7 +34,7 @@ t = PauliMatrix[{1,2,3}];
 ProbeInit[t];
 
 ProbeDirectionalScan[0.2];
-(* Since we did not disable ShowAutoPlot, this will finish by printing the automatic plot. *)
+(* Since we did not disable ShowAutoPlot, this prints the automatic plot. *)
 (* Since the Pauli Matrices exhibit exceptional rotational symmetry *)
 (* the scans of all 3 axes will overlap. *)
 ```
@@ -84,7 +84,7 @@ ProbeShowDirectionalPlot[];
 (* Since the matrices are Gaussian they will not exhibit strong rotational symmetry. *) 
 (* The 5 scans will thus not overlap. *)
 
-(* Take note of how the scan in the direction corresponding to the stretched matrix changes *)
-(* compared to the unstretched case above. *)
+(* Take note of how the scan in the direction corresponding to the stretched *)
+(* matrix changes compared to the unstretched case above. *)
 
 ```
