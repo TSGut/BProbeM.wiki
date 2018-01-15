@@ -44,4 +44,4 @@ Dynamic[ListPointPlot3D[ProbeGetPoints[], BoxRatios -> Automatic]]
 (* Now activate the scanning procedure and watch the plot. *)
 ProbeScan[];
 ```
-If your computer is not too fast, you should see the sphere building up over time.
+If your computer is not too fast, you should see the 2-sphere building up over time.
