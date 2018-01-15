@@ -1,5 +1,7 @@
 `ProbeScan` performs the actual scanning procedure. It implements the algorithm to rasterize the semi-classical limit of the brane configuration defined by a set of matrices as submanifold of the target space ![](http://mathurl.com/jswxa39.png). For more information, see [the paper containing the theoretical background.](https://arxiv.org/abs/1601.08007)
 
+The quality of the scans produced by `ProbeScan` can be vastly improved by manually adjusting certain parameters. A useful starting point to look for ways to focus and improve `ProbeScan`'s performance is using `ProbeDirectionalScan` to 'test the waters', so to speak, and then use information obtained from that initial naive scan and feed it into `ProbeScan` via `ProbeReset`.
+
 ### How to use `ProbeScan`
 
 `ProbeScan` can be used like any other function in Mathematica once the BProbe package has been installed and initialized in a given notebook.
