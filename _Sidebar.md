@@ -18,7 +18,8 @@
 <br>[`ProbeGetDirectionalData`](ProbeGetDirectionalData) ([ex](ProbeGetDirectionalData#example))
 <br>[`ProbeShowDirectionalPlot`](ProbeShowDirectionalPlot) ([ex](ProbeShowDirectionalPlot#example))
 
-[`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy) ([args](ProbeGetGroundstateEnergy#arguments), [ex](ProbeGetGroundstateEnergy#example))
+[`ProbeGetOperator`](ProbeGetOperator) ([ex](ProbeGetOperator#example))
+<br>[`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy) ([args](ProbeGetGroundstateEnergy#arguments), [ex](ProbeGetGroundstateEnergy#example))
 <br>[`ProbeGetEnergies`](ProbeGetEnergies) ([args](ProbeGetEnergies#arguments), [ex](ProbeGetEnergies#example))
 <br>[`ProbeGetGroundstate`](ProbeGetGroundstate) ([args](ProbeGetGroundstate#arguments), [ex](ProbeGetGroundstate#example))
 <br>[`ProbeGetGroundstates`](ProbeGetGroundstates) ([args](ProbeGetGroundstates#arguments), [ex](ProbeGetGroundstates#example))
