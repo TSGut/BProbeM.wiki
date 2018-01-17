@@ -46,7 +46,7 @@ Options | Description
 
 ### Fuzzy 2-sphere
 ```Mathematica
-<< BProbe`
+<< BProbeM`
 
 t = PauliMatrix[{1,2,3}];
 ProbeInit[t];
