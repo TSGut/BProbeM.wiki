@@ -9,7 +9,7 @@ This method admits no arguments nor options.
 
 ### Example
 ```Mathematica
-<< BProbe`
+<< BProbeM`
 
 (* initialization *)
 t = PauliMatrix[{1,2,3}];
