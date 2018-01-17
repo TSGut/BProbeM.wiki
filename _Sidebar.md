@@ -14,7 +14,7 @@
 <br>[`ProbeGetPoints`](ProbeGetPoints) ([ex](ProbeGetPoints#example))
 <br>[`ProbeGetTangetspaces`](ProbeGetTangentspaces) ([ex](ProbeGetTangentspaces#example))
 
-[`ProbeDirectionalScan`](ProbeDirectionalScan) ([args](ProbeInit#arguments),[opts](ProbeDirectionalScan#options), [ex](ProbeDirectionalScan#examples))
+[`ProbeDirectionalScan`](ProbeDirectionalScan) ([args](ProbeInit#arguments), [opts](ProbeDirectionalScan#options), [ex](ProbeDirectionalScan#examples))
 <br>[`ProbeGetDirectionalData`](ProbeGetDirectionalData) ([ex](ProbeGetDirectionalData#examples))
 <br>[`ProbeShowDirectionalPlot`](ProbeShowDirectionalPlot) ([ex](ProbeShowDirectionalPlot#examples))
 
