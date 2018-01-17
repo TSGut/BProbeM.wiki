@@ -9,7 +9,7 @@
 
 [`ProbeInit`](ProbeInit) ([args](ProbeInit#arguments), [opts](ProbeInit#options), [ex](ProbeInit#example))
 
-[`ProbeScan`](ProbeScan) ([opts](ProbeScan#options), [ex](ProbeScan#example))
+[`ProbeScan`](ProbeScan) ([opts](ProbeScan#options), [ex](ProbeScan#examples))
 <br>[`ProbeReset`](ProbeReset) ([opts](ProbeReset#options), [ex](ProbeReset#example))
 <br>[`ProbeGetPoints`](ProbeGetPoints) ([ex](ProbeGetPoints#example))
 <br>[`ProbeGetTangetspaces`](ProbeGetTangentspaces) ([ex](ProbeGetTangentspaces#example))
