@@ -51,8 +51,8 @@ For a detailed description of the methods and examples please visit the associat
 
 ### Fuzzy 2-sphere
 
-See the attached [Wolfram Mathematica notebook on the Fuzzy 2-sphere](fuzzy_sphere.nb).
+See the attached [Wolfram Mathematica notebook on the Fuzzy 2-sphere (Right Click + Save As)](fuzzy_sphere.nb).
 
 ### [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
 
-See the attached [Wolfram Mathematica notebook on GUE matrices](gue_matrices.nb).
+See the attached [Wolfram Mathematica notebook on GUE matrices (Right Click + Save As)](gue_matrices.nb).
