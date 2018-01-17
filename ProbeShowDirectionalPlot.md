@@ -7,7 +7,7 @@
 ### Fuzzy 2-sphere
 
 ```Mathematica
-<< BProbe`
+<< BProbeM`
 
 (* initialization *)
 t = PauliMatrix[{1,2,3}];
@@ -25,7 +25,7 @@ ProbeShowDirectionalPlot[];
 ### [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
 
 ```Mathematica
-<< BProbe`
+<< BProbeM`
 
 (* Generate 5x20x20 random GUE matrices *)
 RandoMatrices = ConstantArray[0, 5];
