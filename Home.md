@@ -47,7 +47,7 @@ In addition, this package provides matrix representations of SU(2) and SU(3) thr
 
 For a detailed description of the methods and examples please visit the associated Wiki-pages. They are accompanied with small examples. Two larger examples that go through a typical application process including the thought process of BProbeM are provided in the [Examples](#examples)-section.
 
-## Examples
+## Large Examples
 
 ### Fuzzy 2-sphere
 
