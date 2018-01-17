@@ -7,7 +7,7 @@ However, `ProbeGetGroundstates` is almost always faster since it uses paralleliz
 This method admits no arguments nor options.
 
 
-### Examples
+### Example
 
 ```Mathematica
 << BProbeM`
