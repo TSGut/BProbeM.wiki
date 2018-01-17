@@ -40,7 +40,7 @@ Options | Description
 
 ```Mathematica
 (* load the package *)
-<< BProbe`
+<< BProbeM`
 
 (* generate a list t consisting of the 3 Pauli matrices *)
 t = PauliMatrix[{1,2,3}];
