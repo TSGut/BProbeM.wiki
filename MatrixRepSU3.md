@@ -15,7 +15,7 @@ Argument | Description
 ### Example
 
 ```Mathematica
-<< BProbe`
+<< BProbeM`
 
 (* the following method returns a 3-dimensional representation, *)
 (* namely a list of Gellmann matrices in the usual order*)
