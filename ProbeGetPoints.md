@@ -10,7 +10,7 @@ This method admits no arguments nor options.
 ### Fuzzy 2-sphere
 
 ```Mathematica
-<< BProbe`
+<< BProbeM`
 
 (* Initialization *)
 t = PauliMatrix[{1,2,3}];
@@ -30,7 +30,7 @@ ListPointPlot3D[pointlist , BoxRatios -> Automatic]
 
 The following neat example plots the generated points "on the fly", so that you can watch the calculation. It is not generally recommended to do this unless the matrices in question are relatively small and the computation is thus sufficiently fast, since Mathematica's [Dynamic](http://reference.wolfram.com/language/ref/Dynamic.html) environment comes at a relatively large computational cost.
 ```Mathematica
-<< BProbe`
+<< BProbeM`
 
 (* Initialization *)
 t = PauliMatrix[{1,2,3}];
