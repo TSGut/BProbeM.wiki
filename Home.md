@@ -55,4 +55,4 @@ See the attached [Wolfram Mathematica notebook on the Fuzzy 2-sphere](fuzzy_sphe
 
 ### [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
 
-See the attached [Wolfram Mathematica notebook on GUE matrices](fuzzy_sphere.nb).
+See the attached [Wolfram Mathematica notebook on GUE matrices](gue_matrices.nb).
