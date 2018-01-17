@@ -9,7 +9,7 @@ This method admits no arguments nor options.
 ### Fuzzy 2-sphere
 
 ```Mathematica
-<< BProbe`
+<< BProbeM`
 
 (* Initialization *)
 t = PauliMatrix[{1,2,3}];
