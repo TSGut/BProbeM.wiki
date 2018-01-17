@@ -15,7 +15,7 @@ Argument | Description
 ### Examples
 
 ```Mathematica
-<< BProbe`
+<< BProbeM`
 
 t = PauliMatrix[{1,2,3}];
 ProbeInit[t];
