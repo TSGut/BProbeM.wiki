@@ -10,7 +10,7 @@ This method admits no arguments nor options.
 ### Examples
 
 ```Mathematica
-<< BProbe`
+<< BProbeM`
 
 t = PauliMatrix[{1,2,3}];
 ProbeInit[t];
