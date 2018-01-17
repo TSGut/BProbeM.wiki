@@ -15,7 +15,7 @@ Argument | Description
 ### Example
 
 ```Mathematica
-<< BProbe`
+<< BProbeM`
 
 MatrixRepSU2[2]
 (* Returns list of Pauli matrices *)
