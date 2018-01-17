@@ -1,6 +1,5 @@
 `MatrixRepSU3` returns a specific matrix representation of the group SU(3) with [highest weight] as given via non-optional argument. The method returns a [`List`] of eight matrices.
 
-
 This method admits no options.
 
 ### Arguments
@@ -9,7 +8,7 @@ This method admits no options.
 
 Argument | Description
 :-------:|:-----------
-`hightest_weight`    | `highest_weight` is the [highest weight] of the matrix representation. It is represented as [`List`] of two integers.<br>TODO: name of the used highest-weight numbering scheme?
+`hightest_weight`    | The input argument is the [highest weight] of the desired matrix SU(3) representation. It is represented as [`List`] of two integers.
 
 
 ### Example
