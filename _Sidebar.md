@@ -11,7 +11,7 @@
 
 [`ProbeScan`](ProbeScan) ([opts](ProbeScan#options), [ex](ProbeScan#examples))
 <br>[`ProbeReset`](ProbeReset) ([opts](ProbeReset#options), [ex](ProbeReset#example))
-<br>[`ProbeGetPoints`](ProbeGetPoints) ([ex](ProbeGetPoints#example))
+<br>[`ProbeGetPoints`](ProbeGetPoints) ([ex](ProbeGetPoints#examples))
 <br>[`ProbeGetTangetspaces`](ProbeGetTangentspaces) ([ex](ProbeGetTangentspaces#example))
 
 [`ProbeDirectionalScan`](ProbeDirectionalScan) ([args](ProbeInit#arguments), [opts](ProbeDirectionalScan#options), [ex](ProbeDirectionalScan#examples))
