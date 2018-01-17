@@ -1,4 +1,4 @@
-`MatrixRepSU3` returns a specific matrix representation of the group SU(3) with [highest weight] as given via non-optional argument. The method returns a [`List`] of eight matrices.
+`MatrixRepSU3` returns a specific matrix representation of the group SU(3) with [highest weight] as given via non-optional argument, e.g. for (1,0) it will return the [Gellmann matrices](Gellmann matrices). The method returns a [`List`] of eight matrices.
 
 This method admits no options.
 
