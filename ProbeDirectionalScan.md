@@ -42,7 +42,7 @@ Since the fuzzy 2-sphere exhibits exceptional rotational symmetry the scans of a
 ### [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
 
 ```Mathematica
-<< BProbe`
+<< BProbeM`
 
 (* Generate 5x20x20 random GUE matrices *)
 RandoMatrices = ConstantArray[0, {5}];
@@ -66,7 +66,7 @@ Since the matrices are Gaussian they will not exhibit strong rotational symmetry
 ### **Scaled** [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
 
 ```Mathematica
-<< BProbe`
+<< BProbeM`
 
 (* Generate 5x20x20 random GUE matrices, but stretch the first of them by factor 10 *)
 RandoMatrices = ConstantArray[0, 5];
