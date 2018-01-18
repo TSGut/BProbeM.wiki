@@ -6,6 +6,8 @@ BProbeM is a [fork](https://en.wikipedia.org/wiki/Fork_(software_development)) o
 
 The underlying theory is not described in this documentation, and for a comprehensive treatment is referred to [the paper introducing the original BProbe](https://arxiv.org/abs/1601.08007).
 
+For the purposes of citing use of this package: [![DOI](https://zenodo.org/badge/113610208.svg)](https://zenodo.org/badge/latestdoi/113610208)
+
 ## Installation & Getting Started
 
 How to install and use this package is described in [Installation & Getting-Started](Installation-&-Getting-Started).
