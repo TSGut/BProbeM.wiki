@@ -60,11 +60,6 @@ See [ProbeGetPoints](ProbeGetPoints) for information on how to retrieve this poi
 
 The result will be an approximation to the unit sphere embedded in R^3.
 
-### [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
-
-### **Scaled** [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
-
-
 [`ProbeReset`]: ProbeReset
 [`ProbeInit`]: ProbeInit
 [`Monitor`]: https://reference.wolfram.com/language/ref/Monitor.html
