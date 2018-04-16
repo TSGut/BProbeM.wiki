@@ -1,6 +1,6 @@
 `ProbeGetEnergies` is similar to [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy). The difference is, it does not only return the smallest energy, but all energies of the Laplace or Dirac operator at the input point p in question.
 
-This is basically equivalent to running `Eigenvalues[ProbeGetOperator[]@@N[p]]` for the Laplace and squared Dirac operator. For the non-squared Dirac operator `ProbeGetEnergies` returns the absolute values of the operator eigenvalues since this is necessary for the energy based algorithm of BProbeM. See the example for details
+This is basically equivalent to running `Eigenvalues[ProbeGetOperator[]@@N[p]]` for the Laplace and squared Dirac operator. For the non-squared Dirac operator `ProbeGetEnergies` returns the absolute values of the operator eigenvalues since this is necessary for the energy based algorithm of BProbeM. See the example for details.
 
 This method admits no options.
 
