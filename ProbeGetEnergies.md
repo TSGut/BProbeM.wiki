@@ -1,6 +1,6 @@
 `ProbeGetEnergies` is similar to [`ProbeGetGroundstateEnergy`](ProbeGetGroundstateEnergy). The difference is, it does not only return the smallest energy, but all energies of the Laplace or Dirac operator at the input point p in question.
 
-This is basically equivalent to running `Eigenvalues'[['ProbeGetOperator[]'](ProbeGetOperator)'@@N[p]`].
+This is basically equivalent to running `Eigenvalues[ProbeGetOperator[]@@N[p]].
 
 This method admits no options.
 
