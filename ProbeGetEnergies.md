@@ -29,15 +29,4 @@ Print[ ProbeGetEnergies[p] ];
 
 (* easily verify that the methods are a shortcut to the EVs of the operator *)
 Eigenvalues[ProbeGetOperator[]@@N[p]]
-
-(* Now use the non-squared Dirac operator instead *)
-ProbeInit[t,Probe->"Dirac"];
-
-(* prints out the energies of the Dirac operator *)
-(* note positivity, since absolute values are taken for the non-squared Dirac!  *)
-p={1,0,0};
-Print[ ProbeGetEnergies[p] ];
-
-(* The other method does not take absolute values and thus returns the list of EVs directly *)
-Eigenvalues[ProbeGetOperator[]@@N[p]]
 ```
