@@ -22,8 +22,7 @@ t = PauliMatrix[{1,2,3}];
 (* With no selection made, this will compute the Laplace operator *)
 ProbeInit[t];
 
-(* prints out the eigenvalues of the Laplace operator *)
-(* in question at the point  *)
+(* prints out the eigenvalues of the Laplace operator at p *)
 p={1,0,0};
 Print[ ProbeGetEnergies[p] ];
 
