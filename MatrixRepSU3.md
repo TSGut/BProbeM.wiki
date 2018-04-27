@@ -22,7 +22,7 @@ Argument | Description
 MatrixRepSU3[{1,0}]
 
 (* The following returns the trivial representation. *)
-MatrixRepSU2[{0,0}]
+MatrixRepSU3[{0,0}]
 ```
 
 [`List`]: https://reference.wolfram.com/language/ref/List.html
