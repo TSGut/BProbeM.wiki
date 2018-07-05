@@ -63,4 +63,4 @@ See the attached [Wolfram Mathematica notebook on GUE matrices (Right Click + Sa
 
 As an additional service for learning how to use this package, we include a sort of "exercise" notebook here as well. In this notebook we will provide a set of matrices and it is up to you to study its semi-classical limit. Remember: The challenge is to understand the structure of an unknown matrix geometry, so try to approach it as such. To do the exercise without help, simply copy the initialization matrix set at the top of the notebook and explore the provided 'special' matrix geometry yourself.
 
-See the attached [exercise notebook including step by step help (Right Click + Save As)](exercise.nb).
+See the attached [Wolfram Mathematica notebook including step by step help (Right Click + Save As)](exercise.nb).
