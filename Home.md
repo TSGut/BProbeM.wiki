@@ -59,7 +59,7 @@ See the attached [Wolfram Mathematica notebook on the Fuzzy 2-sphere (Right Clic
 
 See the attached [Wolfram Mathematica notebook on GUE matrices (Right Click + Save As)](gue_matrices.nb).
 
-## A Training Notebooks
+## A Training Notebook
 
 As an additional service for learning how to use this package, we include a sort of "exercise" notebook here as well. In this notebook we will provide a set of matrices and it is up to you to study its semi-classical limit. Since the notebook provides the matrices explicitly, it is easy to check if you correctly identified what is going on in the matrix set but we also provide a helper notebook which walks you through this exercise as well. Remember: The challenge is to understand the structure of an unknown matrix geometry, so try to approach it as such.
 
