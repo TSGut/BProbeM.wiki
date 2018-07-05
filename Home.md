@@ -49,7 +49,7 @@ In addition, this package provides matrix representations of SU(2) and SU(3) thr
 
 For a detailed description of the methods and examples please visit the associated Wiki-pages. They are accompanied with small examples. Two larger examples that go through a typical application process including the thought process of BProbeM are provided in the [Examples](#examples)-section.
 
-## Large Examples
+## Large Example Notebooks
 
 ### Fuzzy 2-sphere
 
@@ -58,3 +58,11 @@ See the attached [Wolfram Mathematica notebook on the Fuzzy 2-sphere (Right Clic
 ### [Gaussian Unitary Matrix Distribution](http://reference.wolfram.com/language/ref/GaussianUnitaryMatrixDistribution.html)
 
 See the attached [Wolfram Mathematica notebook on GUE matrices (Right Click + Save As)](gue_matrices.nb).
+
+## A Training Notebooks
+
+As an additional service for learning how to use this package, we include a sort of "exercise" notebook here as well. In this notebook we will provide a set of matrices and it is up to you to study its semi-classical limit. Since the notebook provides the matrices explicitly, it is easy to check if you correctly identified what is going on in the matrix set but we also provide a helper notebook which walks you through this exercise as well. Remember: The challenge is to understand the structure of an unknown matrix geometry, so try to approach it as such.
+
+[The exercise notebook with very little guidance (Right Click + Save As)](exercise_nohelp.nb).
+
+[The exercise notebook with a bit of help (Right Click + Save As)](exercise_withhelp.nb).
